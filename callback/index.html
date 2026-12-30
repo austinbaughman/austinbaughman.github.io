@@ -1,0 +1,5 @@
+<!doctype html><meta charset="utf-8"><title>Tesla sign-in done</title>
+<body style="font-family:sans-serif;max-width:40em;margin:2em auto">
+<h2>Tesla sign-in finished</h2><p>You can close this page. Your assistant reads the code from this page's address.</p>
+<p id="c" style="word-break:break-all;color:#555"></p>
+<script>var q=new URLSearchParams(location.search);document.getElementById('c').textContent=q.get('error')?('Error: '+q.get('error')):(q.get('code')?'Code received.':'No code in URL.');</script>
